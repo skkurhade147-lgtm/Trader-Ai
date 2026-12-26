@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trader-Ai</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1120;color:white;font-family:Arial}
+header{background:#151f32;padding:20px;font-size:24px;font-weight:bold}
+main{padding:18px;max-width:900px;margin:auto}
+.card{background:#17243a;padding:20px;border-radius:12px;margin:15px 0}
+h2{color:#55c8ff}
+.price{font-size:32px;font-weight:bold}
+.green{color:#00e69a}
+.red{color:#ff6262}
+button{padding:13px;border:0;border-radius:8px;font-weight:bold;margin:5px}
+.buy{background:#00bd83;color:white}
+.sell{background:#e44757;color:white}
+.stop{background:#45536b;color:white}
+small{color:#aab7ca}
+</style>
+</head>
+<body>
+<header>🤖 TRADER-AI</header>
+<main>
+<div class="card">
+<h2>NIFTY MARKET</h2>
+<div class="price" id="price">Waiting for Live Data</div>
+<small>Live market connection pending</small>
+</div>
+<div class="card">
+<h2>AI Trading Signals</h2>
+<h3 id="signal">WAITING</h3>
+<small>Signals will activate after data connection.</small>
+</div>
+<div class="card">
+<h2>Trading Controls</h2>
+<button class="buy" disabled>BUY</button>
+<button class="sell" disabled>SELL</button>
+<button class="stop" disabled>STOP</button>
+<p><small>Automatic trading is not connected yet.</small></p>
+</div>
+<div class="card">
+<h2>Broker Connection</h2>
+<p>Broker: 5paisa</p>
+<p>Status: <span class="red">Not Connected</span></p>
+</div>
+<div class="card">
+<h2>Risk Management</h2>
+<p>Stop Loss: Pending</p>
+<p>Target: Pending</p>
+<p>Maximum Trades: 3 per day</p>
+</div>
+</main>
+</body>
+</html>
